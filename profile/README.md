@@ -3,13 +3,15 @@
 **French open-source systems engineering lab — Windows internals, hardware telemetry, firmware crates, and reproducible latency experiments in pure Rust, built by [Latence](https://latence.app).**  
 *Laboratoire français d'ingénierie systèmes et bas niveau — internes Windows, télémétrie matérielle, firmware et expériences de latence reproductibles en Rust pur.*
 
-> **[English](#about)** *(international reference)* · **[Version française](#à-propos--latence-labs-france)**
+> **[English](#about)** *(international reference)* · **[Version française](#à-propos--latence-labs-france)** · **[contact@latence.app](mailto:contact@latence.app)**
 
 ---
 
 ## About
 
 Latence Labs builds small, auditable Windows systems crates and reproducible low-latency integration experiments in pure Rust. We favor direct OS interfaces, minimal dependency trees, hardware timestamps, and published negative results over opaque abstractions.
+
+Originally developed internally for [Latence](https://latence.app), our core systems crates and hardware R&D notes are progressively open-sourced here (starting in late 2026) so the wider Windows/Rust engineering community can audit, benchmark, and reuse them directly.
 
 ## Crates
 
@@ -25,6 +27,7 @@ Latence Labs builds small, auditable Windows systems crates and reproducible low
 | Repository | Focus |
 | --- | --- |
 | [`zerolag-aim`](https://github.com/latence-labs/zerolag-aim) | Low-latency Windows rendering & input-to-photon integration study in a single `4.77 MiB` portable executable (`5,000,192 B`, pure Rust + HLSL, single Cargo dependency: `windows = "0.58.0"`). Tests 5 hypotheses (`H1`–`H5`) with D3D12 hardware timestamps (`[ts]`), PresentMon `2.6.1` ETW traces, and GPU L2 cache scaling from `720p` to `16K` (`10.55×` RTX 4070 Ti L2). |
+| [`latence.app-gpu-unlock-ada`](https://github.com/latence-labs/latence.app-gpu-unlock-ada) | Experimental MSI RTX 4070 Ti (AD104) Windows UEFI port (GPL-2.0-only), with numerical tests and measured hardware evidence; based on `gpu-unlock-ada`. |
 
 ## Principles
 
@@ -37,7 +40,9 @@ Latence Labs builds small, auditable Windows systems crates and reproducible low
 
 ## À propos — Latence Labs (France)
 
-**Latence Labs** est un laboratoire français open-source d'ingénierie systèmes et bas niveau porté par [Latence](https://latence.app). Nous concevons des briques Rust sobres et auditables pour Windows : accès matériel, télémétrie sans pilote vulnérable, analyse firmware et mesure réelle de la latence. L'anglais reste la langue de base de nos dépôts par courtoisie envers la communauté internationale ; nos notes de laboratoire majeures incluent une version française complète.
+**Latence Labs** est un laboratoire français open-source d'ingénierie systèmes et bas niveau porté par [Latence](https://latence.app). Nous concevons des briques Rust sobres et auditables pour Windows : accès matériel, télémétrie sans pilote vulnérable, analyse firmware et mesure réelle de la latence.
+
+Initialement développées en interne pour [Latence](https://latence.app), nos briques bas niveau et notes de recherche matérielle sont ouvertes progressivement en open source sur cette organisation depuis fin 2026. L'anglais reste la langue de base de nos dépôts par courtoisie envers la communauté internationale ; nos notes de laboratoire majeures incluent une version française complète.
 
 ### Crates principales
 
@@ -53,3 +58,6 @@ Latence Labs builds small, auditable Windows systems crates and reproducible low
 | Dépôt | Domaine |
 | --- | --- |
 | [`zerolag-aim`](https://github.com/latence-labs/zerolag-aim) | Étude d'intégration bas niveau sur le rendu Windows et la chaîne entrée-écran dans un exécutable portable unique de `4,77 Mio` (`5 000 192 o`, Rust pur + HLSL, unique dépendance `windows = "0.58.0"`). Cinq hypothèses testées (`H1`–`H5`), horodatages GPU D3D12 `[ts]`, traces ETW PresentMon `2.6.1` et test cache L2 de `720p` à `16K` (`10,55×` les `48 Mio` de L2 d'une RTX 4070 Ti). Voir la [note de laboratoire en français](https://github.com/latence-labs/zerolag-aim#version-française--note-de-laboratoire). |
+| [`latence.app-gpu-unlock-ada`](https://github.com/latence-labs/latence.app-gpu-unlock-ada) | Portage Windows UEFI expérimental pour MSI RTX 4070 Ti (AD104, GPL-2.0-only), avec tests numériques et mesures matérielles ; basé sur `gpu-unlock-ada`. |
+
+Contact : [contact@latence.app](mailto:contact@latence.app)
