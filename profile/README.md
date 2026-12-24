@@ -26,6 +26,8 @@ Originally developed internally for [Latence](https://latence.app), our core sys
 
 | Repository | Focus |
 | --- | --- |
+| [`latence-pilote`](https://github.com/latence-labs/latence-pilote) | Modern, portable, scriptable Windows kernel DPC/ISR latency profiler in pure Rust (`--json`, `--csv`, `--md`, CI exit codes, per-driver `p50/p95/p99/p99.9/max`, explicit ETW integrity, interactive TUI). |
+| [`latence-hid`](https://github.com/latence-labs/latence-hid) | Open-source Windows x64 pure MASM64 kernel mouse upper-filter driver (`latence_hid.sys`), lock-free SPSC shared-memory ring buffer, and reproducible 1,000 Hz A/B input latency benchmark. |
 | [`zerolag-aim`](https://github.com/latence-labs/zerolag-aim) | Low-latency Windows rendering & input-to-photon integration study in a single `4.77 MiB` portable executable (`5,000,192 B`, pure Rust + HLSL, single Cargo dependency: `windows = "0.58.0"`). Tests 5 hypotheses (`H1`–`H5`) with D3D12 hardware timestamps (`[ts]`), PresentMon `2.6.1` ETW traces, and GPU L2 cache scaling from `720p` to `16K` (`10.55×` RTX 4070 Ti L2). |
 | [`latence.app-gpu-unlock-ada`](https://github.com/latence-labs/latence.app-gpu-unlock-ada) | Experimental MSI RTX 4070 Ti (AD104) Windows UEFI port (GPL-2.0-only), with numerical tests and measured hardware evidence; based on `gpu-unlock-ada`. |
 
@@ -57,6 +59,8 @@ Initialement développées en interne pour [Latence](https://latence.app), nos b
 
 | Dépôt | Domaine |
 | --- | --- |
+| [`latence-pilote`](https://github.com/latence-labs/latence-pilote) | Profileur open-source de latence DPC/ISR noyau Windows en Rust pur (`--json`, `--csv`, `--md`, codes de sortie CI, percentiles par pilote `p50/p95/p99/p99.9/max`, intégrité ETW explicite et TUI interactive). |
+| [`latence-hid`](https://github.com/latence-labs/latence-hid) | Pilote filtre noyau souris Windows x64 en pur MASM64 (`latence_hid.sys`), ring buffer SPSC lock-free en mémoire partagée et banc de mesure A/B reproductible à 1 000 Hz. |
 | [`zerolag-aim`](https://github.com/latence-labs/zerolag-aim) | Étude d'intégration bas niveau sur le rendu Windows et la chaîne entrée-écran dans un exécutable portable unique de `4,77 Mio` (`5 000 192 o`, Rust pur + HLSL, unique dépendance `windows = "0.58.0"`). Cinq hypothèses testées (`H1`–`H5`), horodatages GPU D3D12 `[ts]`, traces ETW PresentMon `2.6.1` et test cache L2 de `720p` à `16K` (`10,55×` les `48 Mio` de L2 d'une RTX 4070 Ti). Voir la [note de laboratoire en français](https://github.com/latence-labs/zerolag-aim#version-française--note-de-laboratoire). |
 | [`latence.app-gpu-unlock-ada`](https://github.com/latence-labs/latence.app-gpu-unlock-ada) | Portage Windows UEFI expérimental pour MSI RTX 4070 Ti (AD104, GPL-2.0-only), avec tests numériques et mesures matérielles ; basé sur `gpu-unlock-ada`. |
 
